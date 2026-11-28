@@ -7,9 +7,12 @@
   <meta name="description" content="Which measurement tools are used on the First Portfolio demonstration website, what is measured, what is never collected, and how to manage your consent.">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=6">
+  <link rel="stylesheet" href="css/style.css?v=8">
 
-  <script src="js/consent.js?v=6"></script>
+  <script src="js/consent.js?v=8"></script>
+
+  <!-- 2. Cookiebot (CMP). Zamień d0989840-d3db-4ca7-a295-4127e740e111 na Domain Group ID z panelu Cookiebot. -->
+  <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="d0989840-d3db-4ca7-a295-4127e740e111" data-blockingmode="manual" data-consentmode-defaults="disabled" type="text/javascript"></script>
   <!-- Google Tag Manager: same snippet as in index.html (stage 3) -->
 </head>
 <body>
@@ -39,6 +42,7 @@
         <table>
           <thead><tr><th>Tool</th><th>Consent category</th><th>Purpose</th></tr></thead>
           <tbody>
+            <tr><td>Cookiebot</td><td>Necessary</td><td>Displays the consent banner and stores your consent choices.</td></tr>
             <tr><td>Google Tag Manager</td><td>— (tag management)</td><td>Activates the tools below only once you have given the relevant consent.</td></tr>
             <tr><td>Google Analytics 4</td><td>Analytics</td><td>Page views, button clicks, and the start and completion of the enrollment form.</td></tr>
             <tr><td>Microsoft Clarity</td><td>Analytics</td><td>Click and scroll heatmaps and session recordings, with all form input masked.</td></tr>
@@ -60,8 +64,14 @@
       <p>The information you enter into the form — your name, email address and answers — is <strong>never</strong> sent to analytics or marketing tools and is never included in the page URL. Amounts entered into the contribution planner are not collected either.</p>
 
       <h2>Managing your consent</h2>
-      <p>No analytics or marketing tools are active by default. Using the consent banner, you can accept analytics and marketing separately, reject both, or accept all. Your preferences are stored in your browser (localStorage) and can be changed at any time.</p>
+      <p>Consent is managed with Cookiebot. No analytics or marketing tools are active by default. Using the consent banner, you can accept statistics (analytics) and marketing cookies separately, decline them, or accept all. Your preferences are stored in a cookie named <code>CookieConsent</code> and can be changed or withdrawn at any time.</p>
       <p><button type="button" class="btn btn--lg" data-open-consent>Manage cookie settings</button></p>
+
+      <h2>Cookie declaration</h2>
+      <p>The list below is generated automatically by Cookiebot and shows the cookies currently used on this website.</p>
+      <div class="cookie-declaration">
+        <script id="CookieDeclaration" src="https://consent.cookiebot.com/d0989840-d3db-4ca7-a295-4127e740e111/cd.js" type="text/javascript" async></script>
+      </div>
 
       <h2 id="credits">Image credits</h2>
       <div class="table-wrap">

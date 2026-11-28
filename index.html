@@ -7,12 +7,15 @@
   <meta name="description" content="A four-week online course for beginner investors. Learn how to choose an investment account, build a diversified portfolio and set up a monthly investment plan. No promises of returns. Educational project with a fictional offer.">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=6">
+  <link rel="stylesheet" href="css/style.css?v=8">
 
-  <!-- 1. Consent: default "denied" + restore saved choice. MUST load before GTM. -->
-  <script src="js/consent.js?v=6"></script>
+  <!-- 1. Consent Mode default "denied" + Cookiebot → dataLayer bridge. MUST load before Cookiebot and GTM. -->
+  <script src="js/consent.js?v=8"></script>
 
-  <!-- 2. Google Tag Manager: paste the <script> snippet from your GTM container here (stage 3). -->
+  <!-- 2. Cookiebot (CMP). Zamień d0989840-d3db-4ca7-a295-4127e740e111 na Domain Group ID z panelu Cookiebot. -->
+  <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="d0989840-d3db-4ca7-a295-4127e740e111" data-blockingmode="manual" data-consentmode-defaults="disabled" type="text/javascript"></script>
+
+  <!-- 3. Google Tag Manager: paste the <script> snippet from your GTM container here (stage 3). -->
 </head>
 <body>
   <!-- Google Tag Manager (noscript): paste here (stage 3) -->
@@ -505,6 +508,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=6" defer></script>
+  <script src="js/main.js?v=8" defer></script>
 </body>
 </html>
