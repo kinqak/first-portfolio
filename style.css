@@ -228,7 +228,7 @@ code { font-size: .875em; background: var(--accent-50); color: var(--accent-600)
 .mock__chart { display: flex; align-items: center; gap: 1.25rem; padding: 1rem; background: var(--bg-soft); border-radius: var(--r); }
 .donut { width: 96px; height: 96px; flex: none; }
 .donut__track { fill: none; stroke: var(--line); stroke-width: 14; }
-.donut__seg { fill: none; stroke-width: 14; transform: rotate(-90deg); transform-origin: 60px 60px; }
+.donut__seg { fill: none; stroke-width: 14; }
 .donut__seg--1 { stroke: var(--accent); }
 .donut__seg--2 { stroke: #5cc79b; }
 .donut__seg--3 { stroke: #b7e6d1; }
