@@ -1,19 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy &amp; Analytics | First Portfolio (Educational Project)</title>
-  <meta name="description" content="Which measurement tools are used on the First Portfolio demonstration website, what is measured, what is never collected, and how to manage your consent.">
+  <title>Prywatność i analityka | Pierwszy Portfel (projekt edukacyjny)</title>
+  <meta name="description" content="Jakie narzędzia pomiarowe działają na demonstracyjnej stronie Pierwszy Portfel, co jest mierzone, czego nigdy nie zbieramy i jak zarządzać zgodami.">
   <meta name="theme-color" content="#ffffff">
-  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=8">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=10">
+  <script>document.documentElement.classList.add('js');</script>
 
-  <script src="js/consent.js?v=8"></script>
-
-  <!-- 2. Cookiebot (CMP). Zamień d0989840-d3db-4ca7-a295-4127e740e111 na Domain Group ID z panelu Cookiebot. -->
-  <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="d0989840-d3db-4ca7-a295-4127e740e111" data-blockingmode="manual" data-consentmode-defaults="disabled" type="text/javascript"></script>
-  <!-- 3. Google Tag Manager (GTM-K3S9L6F3) – po consent.js i Cookiebot -->
+  <!-- Google Tag Manager (GTM-K3S9L6F3). Baner zgód Cookiebot i domyślne stany Consent Mode ładuje GTM (szablon Cookiebot CMP). -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
   new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
   j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
@@ -26,83 +23,85 @@
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K3S9L6F3"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
 
-  <div class="demo-bar" role="note"><span>This is an educational project. The course is fictional and no form data is transmitted.</span></div>
+  <div class="demo-bar" role="note"><span>To projekt edukacyjny. Kurs jest fikcyjny, a dane z formularza nie są nigdzie przesyłane.</span></div>
 
   <header class="nav">
     <div class="container nav__inner">
       <a class="logo" href="index.html">
         <svg class="logo__mark" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-dasharray="34 23" stroke-linecap="round" transform="rotate(-90 12 12)"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
-        <span>First Portfolio</span>
+        <span>Pierwszy Portfel</span>
       </a>
-      <a class="btn btn--sm btn--secondary" href="index.html" style="margin-left:auto">Back to the course page</a>
+      <a class="btn btn--sm btn--secondary" href="index.html" style="margin-left:auto">Wróć do strony kursu</a>
     </div>
   </header>
 
   <main id="main" class="doc">
     <div class="container">
-      <p class="eyebrow">Privacy</p>
-      <h1>Privacy &amp; analytics</h1>
-      <p>First Portfolio is an <strong>educational project</strong> developed for a university course in web analytics. The course offered on this website is fictional, and the enrollment form is for demonstration purposes only: the information you enter never leaves your browser and is neither transmitted nor stored.</p>
+      <p class="eyebrow">Prywatność</p>
+      <h1>Prywatność i analityka</h1>
+      <p>Pierwszy Portfel to <strong>projekt edukacyjny</strong> przygotowany na potrzeby przedmiotu z analityki aplikacji webowych. Oferowany kurs jest fikcyjny, a formularz zapisu ma charakter wyłącznie demonstracyjny: wprowadzone dane nie opuszczają przeglądarki i nie są przesyłane ani przechowywane.</p>
 
-      <h2>Tools used on this website</h2>
+      <h2>Narzędzia używane na stronie</h2>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Tool</th><th>Consent category</th><th>Purpose</th></tr></thead>
+          <thead><tr><th>Narzędzie</th><th>Kategoria zgody</th><th>Cel</th></tr></thead>
           <tbody>
-            <tr><td>Cookiebot</td><td>Necessary</td><td>Displays the consent banner and stores your consent choices.</td></tr>
-            <tr><td>Google Tag Manager</td><td>— (tag management)</td><td>Activates the tools below only once you have given the relevant consent.</td></tr>
-            <tr><td>Google Analytics 4</td><td>Analytics</td><td>Page views, button clicks, and the start and completion of the enrollment form.</td></tr>
-            <tr><td>Microsoft Clarity</td><td>Analytics</td><td>Click and scroll heatmaps and session recordings, with all form input masked.</td></tr>
-            <tr><td>Meta Pixel</td><td>Marketing</td><td>Advertising measurement and remarketing to previous visitors of this website.</td></tr>
+            <tr><td>Cookiebot</td><td>Niezbędne</td><td>Wyświetla baner zgód i zapisuje dokonany wybór.</td></tr>
+            <tr><td>Google Tag Manager</td><td>— (zarządzanie tagami)</td><td>Uruchamia poniższe narzędzia wyłącznie po wyrażeniu odpowiedniej zgody.</td></tr>
+            <tr><td>Google Analytics 4</td><td>Statystyka</td><td>Wyświetlenia strony, kliknięcia przycisków, widoczność sekcji oferty oraz rozpoczęcie i zakończenie formularza.</td></tr>
+            <tr><td>Microsoft Clarity</td><td>Statystyka</td><td>Mapy kliknięć i przewijania oraz nagrania sesji z maskowaniem pól formularza.</td></tr>
+            <tr><td>Meta Pixel</td><td>Marketing</td><td>Pomiar reklamowy i ponowne dotarcie (remarketing) do osób, które odwiedziły stronę.</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h2>What is measured</h2>
+      <h2>Co jest mierzone</h2>
       <ul>
-        <li>page views;</li>
-        <li>clicks on “Enroll” buttons, including the section in which they appear;</li>
-        <li>whether the curriculum section was displayed on screen;</li>
-        <li>the start and successful completion of the enrollment form;</li>
-        <li>interactions with the FAQ, the curriculum tabs, the contribution planner and the course suitability check.</li>
+        <li>wyświetlenia strony;</li>
+        <li>kliknięcia przycisków „Zapisz się”, wraz z sekcją, w której się znajdują;</li>
+        <li>to, czy podsumowanie oferty było widoczne na ekranie;</li>
+        <li>rozpoczęcie i poprawne zakończenie formularza demonstracyjnego;</li>
+        <li>interakcje z FAQ, zakładkami programu, kalkulatorem wpłat i testem dopasowania.</li>
       </ul>
 
-      <h2>What is never collected</h2>
-      <p>The information you enter into the form — your name, email address and answers — is <strong>never</strong> sent to analytics or marketing tools and is never included in the page URL. Amounts entered into the contribution planner are not collected either.</p>
+      <h2>Czego nigdy nie zbieramy</h2>
+      <p>Wartości wpisane w formularz — adres e-mail, wybrany termin i poziom doświadczenia — <strong>nigdy</strong> nie są przekazywane do narzędzi analitycznych ani marketingowych i nie trafiają do adresu strony. Nie zbieramy również kwot ustawionych w kalkulatorze wpłat.</p>
 
-      <h2>Managing your consent</h2>
-      <p>Consent is managed with Cookiebot. No analytics or marketing tools are active by default. Using the consent banner, you can accept statistics (analytics) and marketing cookies separately, decline them, or accept all. Your preferences are stored in a cookie named <code>CookieConsent</code> and can be changed or withdrawn at any time.</p>
-      <p><button type="button" class="btn btn--lg" data-open-consent>Manage cookie settings</button></p>
+      <h2>Zarządzanie zgodami</h2>
+      <p>Zgodami zarządza Cookiebot. Domyślnie żadne narzędzie analityczne ani marketingowe nie jest aktywne. W banerze można osobno zaakceptować pliki cookie statystyczne (analityka) i marketingowe, odmówić zgody albo zaakceptować wszystkie. Wybór jest zapisywany w pliku cookie <code>CookieConsent</code> i można go w każdej chwili zmienić lub wycofać. Po wycofaniu wcześniej udzielonej zgody strona zostaje przeładowana, aby narzędzia uruchomione wcześniej przestały działać.</p>
+      <p><button type="button" class="btn btn--lg" data-open-consent>Ustawienia prywatności</button></p>
 
-      <h2>Cookie declaration</h2>
-      <p>The list below is generated automatically by Cookiebot and shows the cookies currently used on this website.</p>
+      <h2>Deklaracja plików cookie</h2>
+      <p>Poniższa lista jest generowana automatycznie przez Cookiebot i przedstawia pliki cookie używane obecnie na stronie.</p>
       <div class="cookie-declaration">
-        <script id="CookieDeclaration" src="https://consent.cookiebot.com/d0989840-d3db-4ca7-a295-4127e740e111/cd.js" type="text/javascript" async></script>
+        <script id="CookieDeclaration" src="https://consent.cookiebot.com/d0989840-d3db-4ca7-a295-4127e740e111/cd.js" data-culture="PL" type="text/javascript" async></script>
       </div>
 
-      <h2 id="credits">Image credits</h2>
+      <h2 id="credits">Źródła grafik</h2>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Element</th><th>Source</th></tr></thead>
+          <thead><tr><th>Element</th><th>Źródło</th></tr></thead>
           <tbody>
-            <tr><td>Logo and favicon</td><td>Original artwork, drawn in SVG for this project.</td></tr>
-            <tr><td>Course preview in the hero section</td><td>Original, built in HTML, CSS and SVG. The chart is decorative and does not represent a recommended allocation.</td></tr>
-            <tr><td>Line icons</td><td>Original SVG icons drawn for this project.</td></tr>
-            <tr><td>Typeface</td><td>System font stack of the visitor's device; no font files are downloaded.</td></tr>
+            <tr><td>Logo i ikona strony</td><td>Grafika autorska, wykonana w SVG na potrzeby projektu.</td></tr>
+            <tr><td>Podgląd kursu w sekcji głównej</td><td>Element autorski wykonany w HTML, CSS i SVG. Wykres ma charakter dekoracyjny i nie przedstawia rekomendowanej alokacji.</td></tr>
+            <tr><td>Ikony liniowe</td><td>Autorskie ikony SVG wykonane na potrzeby projektu.</td></tr>
+            <tr><td>Krój pisma</td><td>Czcionki systemowe urządzenia odwiedzającego; strona nie pobiera plików czcionek.</td></tr>
           </tbody>
         </table>
       </div>
-      <p>No photographs or third-party graphics are used on this website.</p>
+      <p>Na stronie nie wykorzystano zdjęć ani grafik pochodzących od podmiotów trzecich.</p>
     </div>
   </main>
 
   <footer class="footer">
     <div class="container footer__bottom" style="margin-top:0">
-      <p>© 2026 First Portfolio · Educational project</p>
-      <p>Not financial advice.</p>
+      <p>© 2026 Pierwszy Portfel · Projekt edukacyjny</p>
+      <p>To nie jest porada finansowa.</p>
     </div>
   </footer>
+
+  <script src="script.js?v=10" defer></script>
 </body>
 </html>

@@ -1,21 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>First Portfolio | Online Investing Course for Beginners (Educational Project)</title>
-  <meta name="description" content="A four-week online course for beginner investors. Learn how to choose an investment account, build a diversified portfolio and set up a monthly investment plan. No promises of returns. Educational project with a fictional offer.">
+  <title>Pierwszy Portfel | Kurs inwestowania online dla początkujących (projekt edukacyjny)</title>
+  <meta name="description" content="Czterotygodniowy kurs online dla początkujących inwestorów. Naucz się wybierać rachunek inwestycyjny, budować zdywersyfikowany portfel i planować regularne wpłaty. Bez obietnic zysku. Projekt edukacyjny z fikcyjną ofertą.">
   <meta name="theme-color" content="#ffffff">
-  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=8">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=10">
+  <script>document.documentElement.classList.add('js');</script>
 
-  <!-- 1. Consent Mode default "denied" + Cookiebot → dataLayer bridge. MUST load before Cookiebot and GTM. -->
-  <script src="js/consent.js?v=8"></script>
-
-  <!-- 2. Cookiebot (CMP). Zamień d0989840-d3db-4ca7-a295-4127e740e111 na Domain Group ID z panelu Cookiebot. -->
-  <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="d0989840-d3db-4ca7-a295-4127e740e111" data-blockingmode="manual" data-consentmode-defaults="disabled" type="text/javascript"></script>
-
-  <!-- 3. Google Tag Manager (GTM-K3S9L6F3) – po consent.js i Cookiebot -->
+  <!-- Google Tag Manager (GTM-K3S9L6F3). Baner zgód Cookiebot i domyślne stany Consent Mode ładuje GTM (szablon Cookiebot CMP). -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
   new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
   j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
@@ -29,28 +24,28 @@
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
 
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
 
   <div class="demo-bar" role="note">
-    <span>This is an educational project. The course is fictional and no form data is transmitted.</span>
-    <a href="privacy.html">Learn more</a>
+    <span>To projekt edukacyjny. Kurs jest fikcyjny, a dane z formularza nie są nigdzie przesyłane.</span>
+    <a href="privacy.html">Dowiedz się więcej</a>
   </div>
 
   <header class="nav" id="top">
     <div class="container nav__inner">
-      <a class="logo" href="#top" aria-label="First Portfolio – back to top">
+      <a class="logo" href="#top" aria-label="Pierwszy Portfel – powrót na górę strony">
         <svg class="logo__mark" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-dasharray="34 23" stroke-linecap="round" transform="rotate(-90 12 12)"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
-        <span>First Portfolio</span>
+        <span>Pierwszy Portfel</span>
       </a>
-      <nav aria-label="Main">
+      <nav aria-label="Menu główne">
         <ul class="nav__links">
-          <li><a href="#who">Who it's for</a></li>
-          <li><a href="#oferta">Curriculum</a></li>
-          <li><a href="#planner">Planner</a></li>
+          <li><a href="#who">Dla kogo</a></li>
+          <li><a href="#oferta">Program</a></li>
+          <li><a href="#planner">Kalkulator</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
       </nav>
-      <a class="btn btn--sm" href="#zapis" data-cta-location="nav">Enroll now</a>
+      <a class="btn btn--sm" href="#zapis" id="cta-nav" data-cta-location="nav">Zapisz się</a>
     </div>
   </header>
 
@@ -60,36 +55,36 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero__grid">
         <div class="hero__copy">
-          <p class="pill reveal"><span class="pill__dot" aria-hidden="true"></span>Online course · 4 weeks · Beginner level</p>
-          <h1 id="hero-title" class="hero__title reveal">Build your first investment portfolio.<br><span class="hero__title-accent">With clarity and confidence.</span></h1>
-          <p class="hero__lead reveal">A four-week online course for beginners who have savings but don't know where to start. Learn how to choose the right investment account, build a diversified portfolio that matches your goals, and set up a sustainable monthly investment plan.</p>
+          <p class="pill reveal"><span class="pill__dot" aria-hidden="true"></span>Kurs online · 4 tygodnie · Poziom początkujący</p>
+          <h1 id="hero-title" class="hero__title reveal">Zbuduj swój pierwszy portfel inwestycyjny.<br><span class="hero__title-accent">Świadomie i krok po kroku.</span></h1>
+          <p class="hero__lead reveal">Czterotygodniowy kurs online dla osób, które mają oszczędności, ale nie wiedzą, od czego zacząć. Nauczysz się wybierać odpowiedni rachunek inwestycyjny, budować zdywersyfikowany portfel dopasowany do własnych celów i ustalać plan regularnych wpłat.</p>
           <div class="hero__actions reveal">
-            <a class="btn btn--lg" href="#zapis" data-cta-location="hero">Enroll now</a>
-            <a class="btn btn--lg btn--secondary" href="#oferta">View curriculum</a>
+            <a class="btn btn--lg" href="#zapis" id="cta-hero" data-cta-location="hero">Zapisz się na kurs</a>
+            <a class="btn btn--lg btn--secondary" href="#oferta">Zobacz program</a>
           </div>
           <ul class="hero__facts reveal">
-            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No promises of returns</li>
-            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Self-paced learning</li>
-            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No prior experience required</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Bez obietnic zysku</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Nauka we własnym tempie</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Bez wymaganego doświadczenia</li>
           </ul>
         </div>
 
-        <!-- Decorative course preview (illustration only) -->
+        <!-- Dekoracyjny podgląd kursu (wyłącznie ilustracja) -->
         <div class="hero__visual reveal" aria-hidden="true">
           <div class="mock">
             <div class="mock__head">
               <div>
-                <p class="mock__eyebrow">My first portfolio</p>
-                <p class="mock__title">Course progress</p>
+                <p class="mock__eyebrow">Mój pierwszy portfel</p>
+                <p class="mock__title">Postępy w kursie</p>
               </div>
-              <span class="badge">Week 3 of 4</span>
+              <span class="badge">Tydzień 3 z 4</span>
             </div>
             <div class="progress"><span style="width:75%"></span></div>
             <ul class="mock__list">
-              <li class="is-done"><span class="tick"></span>Emergency fund established</li>
-              <li class="is-done"><span class="tick"></span>Risk profile completed</li>
-              <li class="is-done"><span class="tick"></span>Investment account opened</li>
-              <li><span class="tick"></span>Monthly investment plan</li>
+              <li class="is-done"><span class="tick"></span>Poduszka finansowa gotowa</li>
+              <li class="is-done"><span class="tick"></span>Profil ryzyka określony</li>
+              <li class="is-done"><span class="tick"></span>Rachunek inwestycyjny założony</li>
+              <li><span class="tick"></span>Plan miesięcznych wpłat</li>
             </ul>
             <div class="mock__chart">
               <svg viewBox="0 0 120 120" class="donut">
@@ -99,146 +94,146 @@
                 <circle cx="60" cy="60" r="44" class="donut__seg donut__seg--3" pathLength="100" stroke-dasharray="15 85" stroke-dashoffset="-85"/>
               </svg>
               <ul class="legend">
-                <li><span class="legend__sw legend__sw--1"></span>Equities</li>
-                <li><span class="legend__sw legend__sw--2"></span>Bonds</li>
-                <li><span class="legend__sw legend__sw--3"></span>Cash reserve</li>
-                <li class="legend__note">For illustration only. Not investment advice.</li>
+                <li><span class="legend__sw legend__sw--1"></span>Akcje</li>
+                <li><span class="legend__sw legend__sw--2"></span>Obligacje</li>
+                <li><span class="legend__sw legend__sw--3"></span>Rezerwa gotówkowa</li>
+                <li class="legend__note">Wyłącznie ilustracja. To nie jest porada inwestycyjna.</li>
               </ul>
             </div>
           </div>
           <div class="mock-float">
             <span class="mock-float__icon"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>
             <div>
-              <p class="mock-float__label">Next contribution</p>
-              <p class="mock-float__value">10th of each month</p>
+              <p class="mock-float__label">Następna wpłata</p>
+              <p class="mock-float__value">10. dnia każdego miesiąca</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ WHO IT'S FOR ============ -->
+    <!-- ============ DLA KOGO ============ -->
     <section class="section section--soft" id="who" aria-labelledby="who-title">
       <div class="container">
         <header class="section__head">
-          <p class="eyebrow reveal">Who it's for</p>
-          <h2 id="who-title" class="section__title reveal">Is this course right for you?</h2>
+          <p class="eyebrow reveal">Dla kogo</p>
+          <h2 id="who-title" class="section__title reveal">Czy ten kurs jest dla Ciebie?</h2>
         </header>
 
         <div class="grid-3">
           <article class="card reveal">
             <span class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9.5 12 4l9 5.5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20.5h18"/></svg></span>
-            <h3>Your savings are sitting idle</h3>
-            <p>You have been setting money aside since you started working, but it is not working for you. You know there are better options — you are just not sure which ones.</p>
+            <h3>Oszczędności leżą bezczynnie</h3>
+            <p>Odkładasz pieniądze od początku pracy, ale nie służą one realizacji Twoich celów. Wiesz, że istnieją inne możliwości — nie wiesz tylko, którą wybrać.</p>
           </article>
           <article class="card reveal">
             <span class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 4h4v4M4 20 20 4M20 16v4h-4M14.5 14.5 20 20M4 4l5 5"/></svg></span>
-            <h3>The advice is contradictory</h3>
-            <p>Online sources recommend everything from ETFs to individual stocks to doing nothing at all. More information has brought more uncertainty — not a plan.</p>
+            <h3>Porady są sprzeczne</h3>
+            <p>W internecie polecane jest wszystko: od funduszy ETF, przez pojedyncze akcje, po rezygnację z inwestowania. Więcej informacji przyniosło więcej niepewności, a nie plan.</p>
           </article>
           <article class="card reveal">
             <span class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5 19.5 6v6c0 4.6-3.2 7.6-7.5 8.5-4.3-.9-7.5-3.9-7.5-8.5V6L12 3.5z"/></svg></span>
-            <h3>You are afraid of making a mistake</h3>
-            <p>Your main concern is that a single wrong decision could cost you the savings you have worked hard to build.</p>
+            <h3>Obawiasz się błędu</h3>
+            <p>Najbardziej niepokoi Cię to, że jedna nietrafiona decyzja może kosztować oszczędności, które gromadzisz od lat.</p>
           </article>
         </div>
 
-        <!-- Interactive suitability check -->
+        <!-- Interaktywny test dopasowania -->
         <div class="quiz reveal" data-quiz>
           <div class="quiz__intro">
-            <p class="quiz__kicker">30-second check</p>
-            <h3>Find out whether the course is a good fit</h3>
-            <p>Answer four short questions. Your answers stay in your browser.</p>
+            <p class="quiz__kicker">Test w 30 sekund</p>
+            <h3>Sprawdź, czy kurs jest dla Ciebie</h3>
+            <p>Odpowiedz na cztery krótkie pytania. Odpowiedzi pozostają w Twojej przeglądarce.</p>
           </div>
           <form class="quiz__form" novalidate>
             <fieldset class="quiz__q">
-              <legend>I am new to investing, or have only made my first investments.</legend>
+              <legend>Dopiero zaczynam inwestować lub mam za sobą pierwsze inwestycje.</legend>
               <div class="segmented segmented--yn">
-                <input type="radio" name="q1" id="q1y" value="1"><label for="q1y">Yes</label>
-                <input type="radio" name="q1" id="q1n" value="0"><label for="q1n">No</label>
+                <input type="radio" name="q1" id="q1y" value="1"><label for="q1y">Tak</label>
+                <input type="radio" name="q1" id="q1n" value="0"><label for="q1n">Nie</label>
               </div>
             </fieldset>
             <fieldset class="quiz__q">
-              <legend>I have an emergency fund, or I am willing to build one first.</legend>
+              <legend>Mam poduszkę finansową lub planuję zbudować ją w pierwszej kolejności.</legend>
               <div class="segmented segmented--yn">
-                <input type="radio" name="q2" id="q2y" value="1"><label for="q2y">Yes</label>
-                <input type="radio" name="q2" id="q2n" value="0"><label for="q2n">No</label>
+                <input type="radio" name="q2" id="q2y" value="1"><label for="q2y">Tak</label>
+                <input type="radio" name="q2" id="q2n" value="0"><label for="q2n">Nie</label>
               </div>
             </fieldset>
             <fieldset class="quiz__q">
-              <legend>I am looking for a long-term approach rather than quick returns.</legend>
+              <legend>Szukam podejścia długoterminowego, a nie szybkich zysków.</legend>
               <div class="segmented segmented--yn">
-                <input type="radio" name="q3" id="q3y" value="1"><label for="q3y">Yes</label>
-                <input type="radio" name="q3" id="q3n" value="0"><label for="q3n">No</label>
+                <input type="radio" name="q3" id="q3y" value="1"><label for="q3y">Tak</label>
+                <input type="radio" name="q3" id="q3n" value="0"><label for="q3n">Nie</label>
               </div>
             </fieldset>
             <fieldset class="quiz__q">
-              <legend>I want to understand my decisions rather than follow a list of tips.</legend>
+              <legend>Chcę rozumieć swoje decyzje, a nie korzystać z gotowej listy porad.</legend>
               <div class="segmented segmented--yn">
-                <input type="radio" name="q4" id="q4y" value="1"><label for="q4y">Yes</label>
-                <input type="radio" name="q4" id="q4n" value="0"><label for="q4n">No</label>
+                <input type="radio" name="q4" id="q4y" value="1"><label for="q4y">Tak</label>
+                <input type="radio" name="q4" id="q4n" value="0"><label for="q4n">Nie</label>
               </div>
             </fieldset>
           </form>
           <div class="quiz__result" aria-live="polite">
-            <p class="quiz__progress"><span id="quiz-answered">0</span> of 4 answered</p>
+            <p class="quiz__progress">Odpowiedzi: <span id="quiz-answered">0</span> z 4</p>
             <div id="quiz-outcome" hidden>
               <h4 id="quiz-title"></h4>
               <p id="quiz-text"></p>
-              <a class="btn" href="#zapis" data-cta-location="quiz" id="quiz-cta">Enroll now</a>
+              <a class="btn" href="#zapis" id="cta-quiz" data-cta-location="quiz">Zapisz się na kurs</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ CURRICULUM / OFFER (measured: section_view, section_id = "oferta") ============ -->
-    <section class="section" id="oferta" data-section-id="oferta" aria-labelledby="offer-title">
+    <!-- ============ PROGRAM / OFERTA (sekcja oferty: id="oferta") ============ -->
+    <section class="section" id="oferta" aria-labelledby="offer-title">
       <div class="container">
         <header class="section__head">
-          <p class="eyebrow reveal">Curriculum</p>
-          <h2 id="offer-title" class="section__title reveal">Four weeks. Three tangible results.</h2>
-          <p class="section__lead reveal">Concise video lessons and practical worksheets, completed at your own pace. Each module ends with a decision you make for yourself.</p>
+          <p class="eyebrow reveal">Program</p>
+          <h2 id="offer-title" class="section__title reveal">Cztery tygodnie. Trzy konkretne rezultaty.</h2>
+          <p class="section__lead reveal">Krótkie lekcje wideo i praktyczne karty pracy, realizowane we własnym tempie. Każdy moduł kończy się decyzją, którą podejmujesz samodzielnie.</p>
         </header>
 
-        <!-- Interactive curriculum tabs (without JS all panels are shown one below another) -->
+        <!-- Interaktywne zakładki programu (bez JS wszystkie panele są widoczne jeden pod drugim) -->
         <div class="tabs reveal" data-tabs>
-          <div class="tabs__list" role="tablist" aria-label="Course weeks">
+          <div class="tabs__list" role="tablist" aria-label="Tygodnie kursu">
             <button type="button" class="tabs__tab" role="tab" id="tab-w1" aria-controls="panel-w1" aria-selected="true" data-week="week_1">
               <span class="tabs__num">01</span>
-              <span class="tabs__text"><span class="tabs__label">Week 1</span><span class="tabs__title">Foundations</span></span>
+              <span class="tabs__text"><span class="tabs__label">Tydzień 1</span><span class="tabs__title">Podstawy</span></span>
             </button>
             <button type="button" class="tabs__tab" role="tab" id="tab-w2" aria-controls="panel-w2" aria-selected="false" tabindex="-1" data-week="week_2">
               <span class="tabs__num">02</span>
-              <span class="tabs__text"><span class="tabs__label">Week 2</span><span class="tabs__title">Understanding risk</span></span>
+              <span class="tabs__text"><span class="tabs__label">Tydzień 2</span><span class="tabs__title">Zrozumienie ryzyka</span></span>
             </button>
             <button type="button" class="tabs__tab" role="tab" id="tab-w3" aria-controls="panel-w3" aria-selected="false" tabindex="-1" data-week="week_3">
               <span class="tabs__num">03</span>
-              <span class="tabs__text"><span class="tabs__label">Week 3</span><span class="tabs__title">Choosing an account</span></span>
+              <span class="tabs__text"><span class="tabs__label">Tydzień 3</span><span class="tabs__title">Wybór rachunku</span></span>
             </button>
             <button type="button" class="tabs__tab" role="tab" id="tab-w4" aria-controls="panel-w4" aria-selected="false" tabindex="-1" data-week="week_4">
               <span class="tabs__num">04</span>
-              <span class="tabs__text"><span class="tabs__label">Week 4</span><span class="tabs__title">Your investment plan</span></span>
+              <span class="tabs__text"><span class="tabs__label">Tydzień 4</span><span class="tabs__title">Plan inwestycyjny</span></span>
             </button>
           </div>
 
           <div class="tabs__panel" role="tabpanel" id="panel-w1" aria-labelledby="tab-w1" tabindex="0">
             <div class="panel">
               <div class="panel__main">
-                <p class="panel__week">Week 1</p>
-                <h3>Foundations</h3>
-                <p>Define your financial goals and investment horizon, and make sure your emergency fund is in place. Decide how much you can invest without putting your day-to-day finances at risk.</p>
-                <div class="panel__decision"><span>Your decision this week</span><strong>How much can I comfortably invest each month?</strong></div>
+                <p class="panel__week">Tydzień 1</p>
+                <h3>Podstawy</h3>
+                <p>Określ cele finansowe i horyzont inwestycyjny oraz upewnij się, że masz poduszkę finansową. Ustal, jaką kwotę możesz inwestować bez obciążania bieżącego budżetu.</p>
+                <div class="panel__decision"><span>Twoja decyzja w tym tygodniu</span><strong>Jaką kwotę mogę komfortowo inwestować co miesiąc?</strong></div>
               </div>
               <div class="panel__side">
-                <p class="panel__heading">Video lessons</p>
+                <p class="panel__heading">Lekcje wideo</p>
                 <ul class="lessons">
-                  <li>Setting financial goals and an investment horizon</li>
-                  <li>Building and sizing your emergency fund</li>
-                  <li>Calculating a safe monthly amount</li>
+                  <li>Cele finansowe i horyzont inwestycyjny</li>
+                  <li>Budowa i wielkość poduszki finansowej</li>
+                  <li>Wyznaczenie odpowiedniej kwoty miesięcznej</li>
                 </ul>
-                <p class="panel__heading">Worksheet</p>
-                <p class="panel__worksheet">Personal budget and goals</p>
+                <p class="panel__heading">Karta pracy</p>
+                <p class="panel__worksheet">Budżet osobisty i cele</p>
               </div>
             </div>
           </div>
@@ -246,20 +241,20 @@
           <div class="tabs__panel" role="tabpanel" id="panel-w2" aria-labelledby="tab-w2" tabindex="0">
             <div class="panel">
               <div class="panel__main">
-                <p class="panel__week">Week 2</p>
-                <h3>Understanding risk</h3>
-                <p>Learn how equities, bonds and ETFs differ, and assess how much short-term volatility you are comfortable with.</p>
-                <div class="panel__decision"><span>Your decision this week</span><strong>What level of risk is right for me?</strong></div>
+                <p class="panel__week">Tydzień 2</p>
+                <h3>Zrozumienie ryzyka</h3>
+                <p>Poznaj różnice między akcjami, obligacjami i funduszami ETF oraz oceń, jakie krótkoterminowe wahania wartości jesteś w stanie zaakceptować.</p>
+                <div class="panel__decision"><span>Twoja decyzja w tym tygodniu</span><strong>Jaki poziom ryzyka jest dla mnie odpowiedni?</strong></div>
               </div>
               <div class="panel__side">
-                <p class="panel__heading">Video lessons</p>
+                <p class="panel__heading">Lekcje wideo</p>
                 <ul class="lessons">
-                  <li>Equities, bonds and ETFs explained</li>
-                  <li>Volatility, drawdowns and time horizon</li>
-                  <li>Diversification in practice</li>
+                  <li>Akcje, obligacje i fundusze ETF</li>
+                  <li>Zmienność, obsunięcia i horyzont czasowy</li>
+                  <li>Dywersyfikacja w praktyce</li>
                 </ul>
-                <p class="panel__heading">Worksheet</p>
-                <p class="panel__worksheet">Risk profile questionnaire</p>
+                <p class="panel__heading">Karta pracy</p>
+                <p class="panel__worksheet">Kwestionariusz profilu ryzyka</p>
               </div>
             </div>
           </div>
@@ -267,20 +262,20 @@
           <div class="tabs__panel" role="tabpanel" id="panel-w3" aria-labelledby="tab-w3" tabindex="0">
             <div class="panel">
               <div class="panel__main">
-                <p class="panel__week">Week 3</p>
-                <h3>Choosing an account</h3>
-                <p>Compare tax-advantaged accounts with standard brokerage accounts, and open the one that best suits your goals.</p>
-                <div class="panel__decision"><span>Your decision this week</span><strong>Which account best suits my goals?</strong></div>
+                <p class="panel__week">Tydzień 3</p>
+                <h3>Wybór rachunku</h3>
+                <p>Porównaj rachunki z preferencjami podatkowymi (np. IKE, IKZE) ze standardowym rachunkiem maklerskim i wybierz rozwiązanie najlepiej odpowiadające Twoim celom.</p>
+                <div class="panel__decision"><span>Twoja decyzja w tym tygodniu</span><strong>Który rachunek najlepiej odpowiada moim celom?</strong></div>
               </div>
               <div class="panel__side">
-                <p class="panel__heading">Video lessons</p>
+                <p class="panel__heading">Lekcje wideo</p>
                 <ul class="lessons">
-                  <li>Tax-advantaged vs. standard brokerage accounts</li>
-                  <li>Comparing fees and features</li>
-                  <li>Opening an account, step by step</li>
+                  <li>IKE, IKZE i standardowy rachunek maklerski</li>
+                  <li>Porównanie opłat i funkcji</li>
+                  <li>Zakładanie rachunku krok po kroku</li>
                 </ul>
-                <p class="panel__heading">Worksheet</p>
-                <p class="panel__worksheet">Account comparison checklist</p>
+                <p class="panel__heading">Karta pracy</p>
+                <p class="panel__worksheet">Lista kontrolna porównania rachunków</p>
               </div>
             </div>
           </div>
@@ -288,192 +283,192 @@
           <div class="tabs__panel" role="tabpanel" id="panel-w4" aria-labelledby="tab-w4" tabindex="0">
             <div class="panel">
               <div class="panel__main">
-                <p class="panel__week">Week 4</p>
-                <h3>Your investment plan</h3>
-                <p>Set your target allocation and contribution schedule, and learn how to stay disciplined when markets are volatile.</p>
-                <div class="panel__decision"><span>Your decision this week</span><strong>What are my allocation and contribution schedule?</strong></div>
+                <p class="panel__week">Tydzień 4</p>
+                <h3>Plan inwestycyjny</h3>
+                <p>Ustal docelową alokację i harmonogram wpłat oraz dowiedz się, jak zachować konsekwencję w okresach zmienności na rynkach.</p>
+                <div class="panel__decision"><span>Twoja decyzja w tym tygodniu</span><strong>Jaka jest moja alokacja i harmonogram wpłat?</strong></div>
               </div>
               <div class="panel__side">
-                <p class="panel__heading">Video lessons</p>
+                <p class="panel__heading">Lekcje wideo</p>
                 <ul class="lessons">
-                  <li>Setting a target allocation</li>
-                  <li>Automating monthly contributions</li>
-                  <li>Staying disciplined in volatile markets</li>
+                  <li>Wyznaczanie docelowej alokacji</li>
+                  <li>Automatyzacja comiesięcznych wpłat</li>
+                  <li>Konsekwencja w okresach zmienności</li>
                 </ul>
-                <p class="panel__heading">Worksheet</p>
-                <p class="panel__worksheet">Personal investment plan</p>
+                <p class="panel__heading">Karta pracy</p>
+                <p class="panel__worksheet">Osobisty plan inwestycyjny</p>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="outcomes reveal">
-          <p class="outcomes__title">On completing the course, you will have:</p>
+        <!-- Blok podsumowania oferty: cel reguły „Widoczność elementu” w GTM (id="oferta-podsumowanie").
+             Cała sekcja #oferta jest wyższa niż ekran, więc próg 50% byłby dla niej nieosiągalny. -->
+        <div class="outcomes reveal" id="oferta-podsumowanie">
+          <p class="outcomes__title">Po ukończeniu kursu będziesz mieć:</p>
           <div class="grid-3 outcomes__grid">
             <div class="outcome">
               <span class="icon-box icon-box--light" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h4"/></svg></span>
-              <h3>The right investment account</h3>
-              <p>Selected on the basis of clear criteria, not advertising.</p>
+              <h3>Odpowiedni rachunek inwestycyjny</h3>
+              <p>Wybrany na podstawie jasnych kryteriów, a nie reklamy.</p>
             </div>
             <div class="outcome">
               <span class="icon-box icon-box--light" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.5 13A8.5 8.5 0 1 1 11 3.5V13h9.5z"/><path d="M14.5 3.6a8.5 8.5 0 0 1 5.9 5.9h-5.9z"/></svg></span>
-              <h3>A portfolio you understand</h3>
-              <p>A simple allocation that you can explain and justify.</p>
+              <h3>Portfel, który rozumiesz</h3>
+              <p>Prostą alokację, którą potrafisz wyjaśnić i uzasadnić.</p>
             </div>
             <div class="outcome">
               <span class="icon-box icon-box--light" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14.5h3"/></svg></span>
-              <h3>A monthly investment plan</h3>
-              <p>A fixed amount and date that turn investing into a routine.</p>
+              <h3>Plan miesięcznych wpłat</h3>
+              <p>Stałą kwotę i termin, dzięki którym inwestowanie staje się nawykiem.</p>
             </div>
           </div>
           <div class="outcomes__cta">
-            <a class="btn btn--lg btn--light" href="#zapis" data-cta-location="oferta">Enroll in the course</a>
+            <a class="btn btn--lg btn--light" href="#zapis" id="cta-oferta" data-cta-location="oferta">Zapisz się na kurs</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ CONTRIBUTION PLANNER (interactive) ============ -->
+    <!-- ============ KALKULATOR WPŁAT ============ -->
     <section class="section section--soft" id="planner" aria-labelledby="planner-title">
       <div class="container">
         <header class="section__head">
-          <p class="eyebrow reveal">Contribution planner</p>
-          <h2 id="planner-title" class="section__title reveal">See what a monthly habit adds up to</h2>
-          <p class="section__lead reveal">Adjust the sliders to see how much you would set aside over time. The planner shows your contributions only — it does not project investment returns.</p>
+          <p class="eyebrow reveal">Kalkulator wpłat</p>
+          <h2 id="planner-title" class="section__title reveal">Zobacz, ile odłożysz dzięki regularnym wpłatom</h2>
+          <p class="section__lead reveal">Przesuń suwaki, aby zobaczyć, ile odłożysz w wybranym okresie. Kalkulator pokazuje wyłącznie sumę wpłat — nie prognozuje zysków z inwestycji.</p>
         </header>
 
         <div class="planner reveal" data-planner>
           <div class="planner__controls">
             <div class="planner__field">
               <div class="planner__row">
-                <label for="p-amount">Monthly contribution</label>
+                <label for="p-amount">Miesięczna wpłata</label>
                 <output id="p-amount-out" for="p-amount" class="planner__value">300</output>
               </div>
               <input type="range" id="p-amount" min="50" max="2000" step="50" value="300" aria-describedby="p-amount-out">
-              <div class="planner__scale" aria-hidden="true"><span>50</span><span>2,000</span></div>
+              <div class="planner__scale" aria-hidden="true"><span>50</span><span>2000</span></div>
             </div>
 
             <div class="planner__field">
               <div class="planner__row">
-                <label for="p-years">Time horizon</label>
-                <output id="p-years-out" for="p-years" class="planner__value">10 years</output>
+                <label for="p-years">Horyzont czasowy</label>
+                <output id="p-years-out" for="p-years" class="planner__value">10 lat</output>
               </div>
               <input type="range" id="p-years" min="1" max="30" step="1" value="10" aria-describedby="p-years-out">
-              <div class="planner__scale" aria-hidden="true"><span>1 year</span><span>30 years</span></div>
+              <div class="planner__scale" aria-hidden="true"><span>1 rok</span><span>30 lat</span></div>
             </div>
 
             <fieldset class="planner__field planner__currency">
-              <legend>Currency</legend>
+              <legend>Waluta</legend>
               <div class="segmented">
-                <input type="radio" name="p-cur" id="cur-eur" value="EUR" checked><label for="cur-eur">EUR</label>
+                <input type="radio" name="p-cur" id="cur-pln" value="PLN" checked><label for="cur-pln">PLN</label>
+                <input type="radio" name="p-cur" id="cur-eur" value="EUR"><label for="cur-eur">EUR</label>
                 <input type="radio" name="p-cur" id="cur-usd" value="USD"><label for="cur-usd">USD</label>
                 <input type="radio" name="p-cur" id="cur-gbp" value="GBP"><label for="cur-gbp">GBP</label>
-                <input type="radio" name="p-cur" id="cur-pln" value="PLN"><label for="cur-pln">PLN</label>
               </div>
             </fieldset>
           </div>
 
           <div class="planner__result" aria-live="polite">
-            <p class="planner__label">Total contributed</p>
-            <p class="planner__total" id="p-total">€36,000</p>
-            <p class="planner__meta"><span id="p-count">120</span> monthly contributions · <span id="p-yearly">€3,600</span> per year</p>
+            <p class="planner__label">Suma wpłat</p>
+            <p class="planner__total" id="p-total">36 000 zł</p>
+            <p class="planner__meta">Liczba wpłat: <span id="p-count">120</span> · rocznie: <span id="p-yearly">3600 zł</span></p>
             <div class="bars" id="p-bars" aria-hidden="true"></div>
-            <div class="bars__axis" aria-hidden="true"><span>Year 1</span><span id="p-axis-end">Year 10</span></div>
-            <p class="planner__note">Excludes any investment gains or losses, fees and taxes. The value of investments can go down as well as up. For illustration only.</p>
-            <a class="btn btn--lg" href="#zapis" data-cta-location="planner">Learn to build your plan — enroll now</a>
+            <div class="bars__axis" aria-hidden="true"><span>Rok 1</span><span id="p-axis-end">Rok 10</span></div>
+            <p class="planner__note">Nie uwzględnia zysków ani strat z inwestycji, opłat ani podatków. Wartość inwestycji może zarówno rosnąć, jak i spadać. Wyłącznie ilustracja.</p>
+            <a class="btn btn--lg" href="#zapis" id="cta-planner" data-cta-location="planner">Naucz się budować plan — zapisz się</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ OBJECTION + FAQ ============ -->
+    <!-- ============ OBIEKCJA + FAQ ============ -->
     <section class="section" id="faq" aria-labelledby="faq-title">
       <div class="container split">
         <div class="split__intro">
-          <p class="eyebrow reveal">Our approach to risk</p>
-          <h2 id="faq-title" class="section__title reveal">What if I lose money?</h2>
-          <p class="objection reveal">All investing involves risk, and no reputable course can guarantee returns. We therefore make no promises about performance. Instead, we teach you how to <strong>understand and manage risk</strong>: aligning your equity allocation with your time horizon, starting with an amount you can afford to see fluctuate, and investing gradually over time.</p>
-          <a class="btn btn--lg reveal" href="#zapis" data-cta-location="faq">Enroll now</a>
+          <p class="eyebrow reveal">Nasze podejście do ryzyka</p>
+          <h2 id="faq-title" class="section__title reveal">Co, jeśli stracę pieniądze?</h2>
+          <p class="objection reveal">Każda inwestycja wiąże się z ryzykiem i żaden rzetelny kurs nie może zagwarantować zysków. Dlatego nie składamy obietnic dotyczących wyników. Uczymy natomiast, jak <strong>rozumieć ryzyko i nim zarządzać</strong>: dopasować udział akcji do horyzontu inwestycyjnego, zaczynać od kwoty, której wahania możesz zaakceptować, i inwestować stopniowo.</p>
+          <a class="btn btn--lg reveal" href="#zapis" id="cta-faq" data-cta-location="faq">Zapisz się na kurs</a>
         </div>
 
         <div class="faq">
           <details class="faq__item reveal" data-faq-id="kwota_start">
-            <summary>How much money do I need to get started?</summary>
-            <p>There is no fixed minimum. In the first module, you will determine an appropriate amount yourself, based on your regular expenses and your emergency fund.</p>
+            <summary>Ile pieniędzy potrzebuję na start?</summary>
+            <p>Nie ma stałego minimum. W pierwszym module samodzielnie ustalisz odpowiednią kwotę na podstawie stałych wydatków i wielkości poduszki finansowej.</p>
           </details>
           <details class="faq__item reveal" data-faq-id="czas">
-            <summary>How much time does the course require each week?</summary>
-            <p>The course consists of short lessons and worksheets that you complete at your own pace — typically two to three hours per week.</p>
+            <summary>Ile czasu tygodniowo wymaga kurs?</summary>
+            <p>Kurs składa się z krótkich lekcji i kart pracy realizowanych we własnym tempie — zwykle są to dwie–trzy godziny tygodniowo.</p>
           </details>
           <details class="faq__item reveal" data-faq-id="co_kupic">
-            <summary>Will you tell me which investments to buy?</summary>
-            <p>No. The course does not constitute financial advice or an investment recommendation. It teaches you the criteria you need to make — and justify — your own decisions.</p>
+            <summary>Czy dowiem się, w co konkretnie inwestować?</summary>
+            <p>Nie. Kurs nie stanowi doradztwa inwestycyjnego ani rekomendacji. Uczy kryteriów, dzięki którym samodzielnie podejmiesz decyzje i będziesz w stanie je uzasadnić.</p>
           </details>
           <details class="faq__item reveal" data-faq-id="po_formularzu">
-            <summary>What happens after I enroll?</summary>
-            <p>You will see an on-screen confirmation of your registration. As this is a demonstration website, your details are not sent or stored, and no one will contact you.</p>
+            <summary>Co się stanie po wysłaniu formularza?</summary>
+            <p>Na ekranie wyświetli się komunikat o zakończeniu demonstracji. Ponieważ jest to strona demonstracyjna, dane nie są wysyłane ani zapisywane i nikt się z Tobą nie skontaktuje.</p>
           </details>
         </div>
       </div>
     </section>
 
-    <!-- ============ ENROLLMENT FORM ============ -->
+    <!-- ============ FORMULARZ ZAPISU ============ -->
     <section class="section section--soft" id="zapis" aria-labelledby="form-title">
       <div class="container split split--form">
         <div class="split__intro">
-          <p class="eyebrow reveal">Enrollment</p>
-          <h2 id="form-title" class="section__title reveal">Enroll in the course</h2>
-          <p class="section__lead reveal">Registration takes less than a minute. Complete the form to secure your place on the course.</p>
+          <p class="eyebrow reveal">Zapis</p>
+          <h2 id="form-title" class="section__title reveal">Zapisz się na kurs</h2>
+          <p class="section__lead reveal">Zapis zajmuje mniej niż minutę. Wypełnij formularz, aby zarezerwować miejsce w wybranej edycji kursu.</p>
           <ol class="next-steps reveal">
-            <li><span>1</span><div><strong>Complete the form</strong><p>Four short fields. No payment is required to register.</p></div></li>
-            <li><span>2</span><div><strong>Receive confirmation</strong><p>Your registration is confirmed immediately on screen.</p></div></li>
-            <li><span>3</span><div><strong>Demonstration only</strong><p>This is an educational project: your data never leaves your browser. Please use test data, e.g. <code>test@example.com</code>.</p></div></li>
+            <li><span>1</span><div><strong>Wypełnij formularz</strong><p>Trzy krótkie pola. Zapis nie wymaga płatności.</p></div></li>
+            <li><span>2</span><div><strong>Otrzymaj potwierdzenie</strong><p>Komunikat wyświetli się od razu na ekranie.</p></div></li>
+            <li><span>3</span><div><strong>Wyłącznie demonstracja</strong><p>To projekt edukacyjny: dane nie opuszczają Twojej przeglądarki. Użyj fikcyjnych danych, np. <code>test@example.com</code>.</p></div></li>
           </ol>
         </div>
 
         <div class="form-card reveal">
-          <form id="zapis_kurs" class="form" action="#" method="post" novalidate>
-            <p class="form__required-info">Fields marked <span aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required.</p>
+          <form id="lead-form" class="form" action="#" method="post" novalidate>
+            <p class="form__required-info">Pola oznaczone <span aria-hidden="true">*</span><span class="sr-only">gwiazdką</span> są wymagane.</p>
 
             <div class="field">
-              <label for="f-name">First name <span aria-hidden="true">*</span></label>
-              <input id="f-name" name="first_name" type="text" autocomplete="given-name" required minlength="2" aria-describedby="f-name-err">
-              <p class="field__error" id="f-name-err" aria-live="polite"></p>
-            </div>
-
-            <div class="field">
-              <label for="f-email">Email address <span aria-hidden="true">*</span></label>
-              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-hint f-email-err">
-              <p class="field__hint" id="f-email-hint">We will use this address only to send you course access details.</p>
+              <label for="f-email">Adres e-mail (fikcyjny) <span aria-hidden="true">*</span></label>
+              <input id="f-email" name="email" type="email" autocomplete="off" inputmode="email" required aria-describedby="f-email-hint f-email-err">
+              <p class="field__hint" id="f-email-hint">Użyj fikcyjnego adresu, np. test@example.com — dane nie są wysyłane.</p>
               <p class="field__error" id="f-email-err" aria-live="polite"></p>
             </div>
 
             <div class="field">
-              <label for="f-exp">Investing experience <span aria-hidden="true">*</span></label>
+              <label for="f-term">Termin rozpoczęcia <span aria-hidden="true">*</span></label>
+              <select id="f-term" name="term" required aria-describedby="f-term-err">
+                <option value="">Wybierz termin</option>
+                <option value="2027-01">Edycja styczniowa 2027</option>
+                <option value="2027-02">Edycja lutowa 2027</option>
+                <option value="2027-03">Edycja marcowa 2027</option>
+              </select>
+              <p class="field__error" id="f-term-err" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-exp">Doświadczenie w inwestowaniu <span aria-hidden="true">*</span></label>
               <select id="f-exp" name="experience" required aria-describedby="f-exp-err">
-                <option value="">Please select</option>
-                <option value="none">I have not invested yet</option>
-                <option value="first_steps">I have made my first investments</option>
-                <option value="regular">I invest regularly</option>
+                <option value="">Wybierz odpowiedź</option>
+                <option value="none">Nie mam jeszcze doświadczenia</option>
+                <option value="first_steps">Mam za sobą pierwsze inwestycje</option>
+                <option value="regular">Inwestuję regularnie</option>
               </select>
               <p class="field__error" id="f-exp-err" aria-live="polite"></p>
             </div>
 
-            <div class="field field--check">
-              <input id="f-consent" name="contact_consent" type="checkbox" required aria-describedby="f-consent-err">
-              <label for="f-consent">I agree to be contacted regarding the course. <span class="muted">(No one will contact you in this demonstration.)</span> <span aria-hidden="true">*</span></label>
-              <p class="field__error" id="f-consent-err" aria-live="polite"></p>
-            </div>
-
-            <button type="submit" class="btn btn--lg btn--block">Enroll now</button>
-            <p class="form__fineprint">Demonstration only — no payment is taken and no data is sent.</p>
+            <button type="submit" class="btn btn--lg btn--block">Zapisz się na kurs</button>
+            <p class="form__fineprint">Wyłącznie demonstracja — bez płatności, dane nie są wysyłane.</p>
           </form>
 
           <div id="form-success" class="success" tabindex="-1" hidden>
             <span class="success__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
-            <h3>Thank you for enrolling</h3>
-            <p>Your registration has been received. This was a demonstration — no data has been sent or stored.</p>
-            <button type="button" class="btn btn--secondary" id="form-reset">Submit another registration</button>
+            <h3>Demonstracja zakończona — dane nie zostały wysłane</h3>
+            <p>Tak wyglądałoby potwierdzenie zapisu na kurs. W ramach jednego wyświetlenia strony formularz można wysłać tylko raz.</p>
           </div>
         </div>
       </div>
@@ -485,38 +480,38 @@
       <div class="footer__brand">
         <a class="logo" href="#top">
           <svg class="logo__mark" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-dasharray="34 23" stroke-linecap="round" transform="rotate(-90 12 12)"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>
-          <span>First Portfolio</span>
+          <span>Pierwszy Portfel</span>
         </a>
-        <p>First Portfolio is an educational project developed for a university course in web analytics. The course offered on this website is fictional, and nothing on this website constitutes financial advice or an investment recommendation.</p>
+        <p>Pierwszy Portfel to projekt edukacyjny przygotowany na potrzeby przedmiotu z analityki aplikacji webowych. Oferowany kurs jest fikcyjny, a treści na stronie nie stanowią porady finansowej ani rekomendacji inwestycyjnej.</p>
       </div>
       <div>
-        <p class="footer__heading">Course</p>
+        <p class="footer__heading">Kurs</p>
         <ul class="footer__links">
-          <li><a href="#who">Who it's for</a></li>
-          <li><a href="#oferta">Curriculum</a></li>
+          <li><a href="#who">Dla kogo</a></li>
+          <li><a href="#oferta">Program</a></li>
           <li><a href="#faq">FAQ</a></li>
-          <li><a href="#zapis">Enrollment</a></li>
+          <li><a href="#zapis">Zapis</a></li>
         </ul>
       </div>
       <div>
-        <p class="footer__heading">Privacy</p>
+        <p class="footer__heading">Prywatność</p>
         <ul class="footer__links">
-          <li><a href="privacy.html">Privacy &amp; analytics</a></li>
-          <li><button type="button" class="footer__btn" data-open-consent>Cookie settings</button></li>
+          <li><a href="privacy.html">Prywatność i analityka</a></li>
+          <li><button type="button" class="footer__btn" data-open-consent>Ustawienia prywatności</button></li>
         </ul>
-        <p class="footer__small">Google Analytics 4 and Microsoft Clarity (analytics) and Meta Pixel (marketing) are activated only with your consent.</p>
+        <p class="footer__small">Google Analytics 4 i Microsoft Clarity (statystyka) oraz Meta Pixel (marketing) działają wyłącznie po wyrażeniu zgody.</p>
       </div>
       <div>
-        <p class="footer__heading">Credits</p>
-        <p class="footer__small">All graphics and icons were created in SVG specifically for this project. <a href="privacy.html#credits">Image credits</a></p>
+        <p class="footer__heading">Źródła</p>
+        <p class="footer__small">Wszystkie grafiki i ikony zostały wykonane w SVG na potrzeby projektu. <a href="privacy.html#credits">Źródła grafik</a></p>
       </div>
     </div>
     <div class="container footer__bottom">
-      <p>© <span id="year">2026</span> First Portfolio · Educational project</p>
-      <p>Not financial advice.</p>
+      <p>© <span id="year">2026</span> Pierwszy Portfel · Projekt edukacyjny</p>
+      <p>To nie jest porada finansowa.</p>
     </div>
   </footer>
 
-  <script src="js/main.js?v=8" defer></script>
+  <script src="script.js?v=10" defer></script>
 </body>
 </html>
